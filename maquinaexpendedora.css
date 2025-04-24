@@ -1,0 +1,107 @@
+:root {
+    --color-blanco: #ffffff;
+    --color-dark-blue: #496c9a;
+    --color-light-blue: #e9f0f4;
+    --color-light-gray: #e5e5e5;
+    --color-dark-gray: #2c2c2c;
+    --color-red: #e50026;
+    --color-orange: #f7941d;
+
+    --color-red-new: #ff0000;
+
+    --color-primary: var(--color-red);
+    --color-secondary: var(--color-orange);
+    --color-font-primary: var(--color-dark-gray);
+    --color-font-secondary: var(--color-dark-blue);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-light-blue);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.vending-machine {
+    width: 650px;
+    background: var(--color-dark-gray);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 20px;
+}
+
+.screen {
+    background: var(--color-dark-blue);
+    color: var(--color-light-blue);
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.machine-body {
+    display: flex;
+    gap: 20px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    flex-grow: 1;
+}
+
+.product {
+    background: var(--color-blanco);
+    border-radius: 5px;
+    text-align: center;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+.product img {
+    max-width: 100%;
+    border-radius: 5px;
+}
+
+.product a {
+    text-decoration: none;
+    color: var(--color-font-primary);
+    font-weight: bold;
+    display: block;
+    margin-top: 5px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+    align-items: stretch;
+    min-width: 100px;
+}
+
+.button {
+    background: var(--color-primary);
+    color: var(--color-blanco);
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.button:hover {
+    background: var(--color-red-new);
+}
