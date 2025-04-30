@@ -28,6 +28,7 @@
 
 
 .caja {
+    flex: 1 1 45%;
     background-color: var(--color-blanco);
     padding: 30px;
     border-left: 5px solid var(--color-secondary);
@@ -47,3 +48,12 @@
     grid-template-rows: auto 1fr;
     gap: 20px;
 }
+.img {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+  }
+  
+.img:hover {
+    transform: scale(1.2);
+    z-index: 10;
+  }
