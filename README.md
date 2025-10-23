@@ -88,10 +88,13 @@ Seccion para ejemplo de enlace interno
 
 
 # Notas de pie 
-Enlazo una nota al pie [^1]
+Este es un texto con una nota al pie[^1].
 
-[^1] Esta es la nota al pie
-[^nota] Esta es otra nota al pie
+[^1]: Esta es la nota al pie que aparecerá al final del documento.
+
+Esto es una nota[^nota]
+
+[^nota]: Esto es una nota
 
 ---
 # Tablas
