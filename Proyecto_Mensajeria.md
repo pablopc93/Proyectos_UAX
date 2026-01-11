@@ -1,7 +1,7 @@
 # Proyecto_Mensajeria
 
 ## Foto de Distribución de proyecto 
-<img width="868" height="366" alt="image" src="https://github.com/user-attachments/assets/dd6acf7a-6588-44c8-a929-1a9340c86a04" />
+![diagrama](diagrama.png)
 
 ## Requisitos
 
