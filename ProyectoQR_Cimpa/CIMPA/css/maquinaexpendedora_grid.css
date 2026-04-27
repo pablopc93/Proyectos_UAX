@@ -1,0 +1,142 @@
+:root {
+    --color-blanco: #ffffff;
+    --color-dark-blue: #496c9a;
+    --color-light-blue: #e9f0f4;
+    --color-light-gray: #e5e5e5;
+    --color-dark-gray: #2c2c2c;
+    --color-red: #e50026;
+    --color-orange: #f7941d;
+
+    --color-red-new: #ff0000;
+
+    --color-primary: var(--color-red);
+    --color-secondary: var(--color-orange);
+    --color-font-primary: var(--color-dark-gray);
+    --color-font-secondary: var(--color-dark-blue);
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-light-blue);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+    margin: 0;
+    padding-top: 40px; /* Bajamos la máquina */
+}
+
+.vending-machine {
+    width: 1000px;
+    background: var(--color-dark-gray);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 20px;
+    border: 5px solid #000;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.screen {
+    background: var(--color-dark-blue);
+    color: var(--color-light-blue);
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.machine-body {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+.products {
+    display: grid;
+    /* grid-template-columns: repeat(7, 1fr); */
+    grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+    gap: 1rem; /* espacio entre elementos */
+    /* gap: 10px; */
+    background-color: #333;
+    padding: 10px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    display: center;
+}
+
+.product {
+    width: 100%; /* Se adapta al espacio de la grid */
+    height: 120px; /* Altura ajustada */
+    background: var(--color-blanco);
+    border-radius: 5px;
+    text-align: center;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    overflow: hidden; /* Asegura que el contenido no sobresalga */
+}
+
+.product img {
+    max-height: 80px; /* Reducir tamaño de la imagen */
+    object-fit: contain;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.product:hover {
+    transform: scale(1.05);
+}
+
+.product a {
+    text-decoration: none;
+    color: var(--color-font-primary);
+    font-weight: bold;
+    display: block;
+    margin-top: 5px;
+    overflow: hidden; /* Asegura que el texto no sobresalga del contenedor */
+    text-overflow: ellipsis; /* Añade puntos suspensivos si el texto es demasiado largo */
+    white-space: nowrap; /* Evita que el texto se divida en varias líneas */
+}
+
+.buttons {
+    background-color: var(--color-light-gray);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /* Reducir el espacio entre botones */
+    padding: 5px; /* Reducir padding */
+    box-sizing: border-box;
+    max-height: 120px; /* Reducir altura máxima de los botones */
+    min-width: 100px;
+    width: 100%; /* Asegura que los botones ocupen todo el ancho disponible */
+}
+
+.button {
+    background: var(--color-primary);
+    color: var(--color-blanco);
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+    font-size: 0.95rem;
+}
+
+.button:hover {
+    background: var(--color-red-new);
+}

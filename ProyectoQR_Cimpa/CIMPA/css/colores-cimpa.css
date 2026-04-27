@@ -1,0 +1,95 @@
+/* style.css */
+:root {
+    --color-blanco: #ffffff;
+    --color-dark-blue: #496c9a;
+    --color-light-blue: #e9f0f4;
+    --color-light-gray: #e5e5e5;
+    --color-dark-gray: #2c2c2c;
+    --color-red: #e50026;
+    --color-orange: #f7941d;
+
+    --color-red-new: #ff0000;
+
+    --color-primary: var(--color-red);
+    --color-secondary: var(--color-orange);
+    --color-font-primary: var(--color-dark-gray);
+    --color-font-secondary: var(--color-dark-blue);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--color-light-blue);
+    color: var(--color-font-primary);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+header {
+    background-color: var(--color-primary);
+    color: var(--color-blanco);
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#presentation {
+    background-color: var(--color-blanco);
+    padding: 20px;
+    border-left: 5px solid var(--color-secondary);
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+#options > section {
+    background-color: var(--color-blanco);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#options > section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+#options h3 {
+    color: var(--color-font-secondary);
+    margin-bottom: 10px;
+}
+
+#options img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+footer {
+    margin-top: 40px;
+    text-align: center;
+    color: var(--color-font-secondary);
+    font-size: 0.9em;
+    padding-top: 20px;
+    border-top: 1px solid var(--color-light-gray);
+}
